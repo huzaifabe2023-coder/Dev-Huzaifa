@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Huzaifa Esmail — front-end developer building modern, interactive web experiences."
+    />
+    <meta name="theme-color" content="#07050d" />
+    <title>Huzaifa Esmail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-top" aria-hidden="true"></div>
+    <div class="ambient ambient-bottom" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Huzaifa Esmail, home">
+          H<span>E</span>
+        </a>
+
+        <button
+          class="menu-toggle icon-button"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a class="nav-link is-active" href="#home">Home</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="icon-button social-button"
+            href="https://github.com/developerhuzaifa82-ctrl"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 15 3a13.3 13.3 0 0 0-7 0C5.5 1.2 4.3 1.5 4.3 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 8 18.1V22" />
+            </svg>
+          </a>
+          <a
+            class="icon-button social-button linkedin-button"
+            href="https://www.linkedin.com/in/huzaifa-esmail/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" />
+            </svg>
+          </a>
+          <button
+            class="icon-button theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            title="Switch theme"
+          >
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />
+            </svg>
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>Hello, I’m</p>
+          <h1>Huzaifa <span class="gradient-text">Esmail</span></h1>
+          <h2 class="hero-role">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m8 17-5-5 5-5m8 10 5-5-5-5m-2-7-4 24" />
+            </svg>
+            Front-end Developer
+          </h2>
+          <p class="hero-description">
+            I build modern, responsive and interactive web experiences with a passion for technology.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              View My Work <span aria-hidden="true">→</span>
+            </a>
+            <a class="button button-secondary" href="#contact">
+              Contact Me <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Technology icons orbiting a black hole">
+          <div class="black-hole" aria-hidden="true">
+            <div class="black-hole-core"></div>
+          </div>
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <div class="language-orbit">
+            <div class="tech-float react-float" aria-label="React"><span class="tech-face">⚛</span></div>
+            <div class="tech-float js-float" aria-label="JavaScript"><span class="tech-face">JS</span></div>
+            <div class="tech-float html-float" aria-label="HTML5">
+              <span class="tech-face">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path fill="#e44d26" d="M4.6 3.2h22.8l-2.1 24.2L16 30l-9.3-2.6z" />
+                  <path fill="#f16529" d="M16 5.2v22.1l7.5-2.1 1.8-20z" />
+                  <text x="16" y="23" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">5</text>
+                </svg>
+              </span>
+            </div>
+            <div class="tech-float css-float" aria-label="CSS3">
+              <span class="tech-face">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path fill="#264de4" d="M4.6 3.2h22.8l-2.1 24.2L16 30l-9.3-2.6z" />
+                  <path fill="#2965f1" d="M16 5.2v22.1l7.5-2.1 1.8-20z" />
+                  <text x="16" y="23" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">3</text>
+                </svg>
+              </span>
+            </div>
+            <div class="tech-float code-float" aria-label="Code"><span class="tech-face">&lt;/&gt;</span></div>
+            <div class="tech-float tailwind-float" aria-label="Tailwind CSS"><span class="tech-face">≈</span></div>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#projects" aria-label="Scroll to projects">
+          <span></span>
+        </a>
+      </section>
+
+      <div class="neon-divider section-wrap" aria-hidden="true"></div>
+
+      <section class="content-section section-wrap" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">SELECTED WORK</p>
+          <h2>My <span class="gradient-text">Projects</span></h2>
+          <p>Some of my recent work</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-preview restaurant-preview" aria-hidden="true">
+              <img src="./imges/grilli-preview.jpg" alt="" loading="lazy" />
+              <span class="preview-label">GRILLI · RESTAURANT</span>
+            </div>
+            <div class="project-info">
+              <span class="project-icon neural-icon" aria-hidden="true">✦</span>
+              <h3>Grilli Restaurant Website</h3>
+              <p>A restaurant website concept with menu browsing, reservations, and an image-led landing page.</p>
+            </div>
+            <a class="project-link" href="../Food-main/index.html" target="_blank" rel="noreferrer">
+              View Project <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <div class="project-preview foodie-preview" aria-hidden="true">
+              <img src="./imges/foodie-preview.png" alt="" loading="lazy" />
+              <span class="preview-label">FOODIE · BURGERS</span>
+            </div>
+            <div class="project-info">
+              <span class="project-icon neural-icon" aria-hidden="true">✦</span>
+              <h3>Foodie Burger Website</h3>
+              <p>A burger restaurant website featuring a food menu, promotions, delivery information, and reservations.</p>
+            </div>
+            <a class="project-link" href="../foodie-Burger-main/index.html" target="_blank" rel="noreferrer">
+              View Project <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <div class="project-preview furniture-preview" aria-hidden="true">
+              <img src="./imges/woodex-preview.jpg" alt="" loading="lazy" />
+              <span class="preview-label">WOODEX · FURNITURE</span>
+            </div>
+            <div class="project-info">
+              <span class="project-icon neural-icon" aria-hidden="true">⌂</span>
+              <h3>Woodex Furniture Store</h3>
+              <p>A furniture storefront featuring product browsing, category navigation, and featured collections.</p>
+            </div>
+            <a class="project-link" href="../woodex-Furniture-main/index.html" target="_blank" rel="noreferrer">
+              View Project <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <div class="project-preview crafti-preview" aria-hidden="true">
+              <img src="./imges/crafti-preview.jpg" alt="" loading="lazy" />
+              <span class="preview-label">CRAFTI · HANDMADE</span>
+            </div>
+            <div class="project-info">
+              <span class="project-icon neural-icon" aria-hidden="true">✧</span>
+              <h3>Crafti Handmade Products</h3>
+              <p>A handmade goods storefront with artisan collections, product categories, and workshop storytelling.</p>
+            </div>
+            <a class="project-link" href="../Make-Top-Quality-Handmade-Products-main/index.html" target="_blank" rel="noreferrer">
+              View Project <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section skills-section section-wrap" id="skills">
+        <div class="section-heading">
+          <p class="section-kicker">MY TOOLKIT</p>
+          <h2>My <span class="gradient-text">Skills</span></h2>
+          <p>Technologies I work with</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <span class="skill-logo html-logo" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path fill="#e44d26" d="M4.6 3.2h22.8l-2.1 24.2L16 30l-9.3-2.6z" />
+                <path fill="#f16529" d="M16 5.2v22.1l7.5-2.1 1.8-20z" />
+                <text x="16" y="23" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">5</text>
+              </svg>
+            </span>
+            <span>HTML5</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-logo css-logo" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path fill="#264de4" d="M4.6 3.2h22.8l-2.1 24.2L16 30l-9.3-2.6z" />
+                <path fill="#2965f1" d="M16 5.2v22.1l7.5-2.1 1.8-20z" />
+                <text x="16" y="23" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">3</text>
+              </svg>
+            </span>
+            <span>CSS3</span>
+          </div>
+          <div class="skill-card"><span class="skill-logo js-logo">JS</span><span>JavaScript</span></div>
+          <div class="skill-card">
+            <span class="skill-logo typescript-logo" aria-hidden="true">
+              <svg viewBox="0 0 40 40">
+                <rect width="40" height="40" rx="6" fill="#3178c6" />
+                <text x="20" y="27" fill="#fff" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">TS</text>
+              </svg>
+            </span>
+            <span>TypeScript</span>
+          </div>
+          <div class="skill-card"><span class="skill-logo tailwind-logo">≈</span><span>Tailwind CSS</span></div>
+          <div class="skill-card"><span class="skill-logo react-logo">⚛</span><span>React</span></div>
+          <div class="skill-card">
+            <span class="skill-logo nextjs-logo" aria-hidden="true">
+              <svg viewBox="0 0 40 40">
+                <rect width="40" height="40" rx="9" fill="#111" />
+                <path d="M10 29V11h4l12 13.5V11h4v18h-3.8L14 15.4V29z" fill="#fff" />
+              </svg>
+            </span>
+            <span>Next.js</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-logo git-logo" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path fill="#f05032" d="M29.1 14.5 17.5 2.9a1.7 1.7 0 0 0-2.4 0L11.8 6.2l4.1 4.1a2.4 2.4 0 0 1 3 3l3.9 3.9a2.4 2.4 0 1 1-1.4 1.4l-3.7-3.7v9.7a2.4 2.4 0 1 1-1.9-.1V14.1a2.4 2.4 0 0 1-1.3-3.1l-4.1-4.1-7.7 7.6a1.7 1.7 0 0 0 0 2.4l11.6 11.6a1.7 1.7 0 0 0 2.4 0l12.4-12.3a1.7 1.7 0 0 0 0-2.4Z" />
+                <circle cx="11" cy="8" r="2" fill="#fff" />
+                <circle cx="16" cy="13" r="2" fill="#fff" />
+                <circle cx="16" cy="22" r="2" fill="#fff" />
+              </svg>
+            </span>
+            <span>Git</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <div class="about-card">
+          <span class="corner corner-tl"></span>
+          <span class="corner corner-tr"></span>
+          <span class="corner corner-bl"></span>
+          <span class="corner corner-br"></span>
+          <div class="about-art">
+            <div class="portrait-glow"></div>
+            <img
+              class="about-photo"
+              src="./imges/616843447_122154241526907954_3842660422873243247_n.jpg"
+              alt="Huzaifa working at a computer"
+            />
+            <span class="portrait-caption">BUILDING THE FUTURE</span>
+          </div>
+          <div class="about-copy">
+            <p class="section-kicker">A LITTLE ABOUT ME</p>
+            <h2>About <span class="gradient-text">Me</span></h2>
+            <p class="about-subtitle">Know more about me</p>
+            <p class="about-description">
+              I’m Huzaifa Esmail, a passionate Front-end Developer who loves building modern web applications and exploring new technologies. I’m always learning, improving my skills, and striving to create innovative and user-friendly digital experiences.
+            </p>
+            <div class="about-tags">
+              <span>⌘ &nbsp; Web Development</span>
+              <span>➤ &nbsp; Problem Solving</span>
+            </div>
+            <a class="button button-secondary about-button" href="#contact">
+              Learn More <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section contact-section section-wrap" id="contact">
+        <div class="section-heading">
+          <p class="section-kicker">LET’S TALK</p>
+          <h2>Get In <span class="gradient-text">Touch</span></h2>
+          <p>Let’s connect!</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <p>Feel free to reach out for collaboration, questions or just a friendly hello.</p>
+            <button class="button button-primary" type="button" data-open-contact>
+              Contact Me <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:developerhuzaifa82@gmail.com">
+              <span class="contact-icon email-icon" aria-hidden="true">✉</span>
+              <strong>Email</strong>
+              <span>developerhuzaifa82@gmail.com</span>
+            </a>
+            <a class="contact-card" href="https://github.com/developerhuzaifa82-ctrl" target="_blank" rel="noreferrer">
+              <span class="contact-icon github-icon" aria-hidden="true">⌘</span>
+              <strong>GitHub</strong>
+              <span>/PhantomCode</span>
+            </a>
+            <a class="contact-card" href="https://www.linkedin.com/in/huzaifa-esmail/" target="_blank" rel="noreferrer">
+              <span class="contact-icon linkedin-icon" aria-hidden="true">in</span>
+              <strong>LinkedIn</strong>
+              <span>/huzaifa-esmail</span>
+            </a>
+            <a class="contact-card" href="https://telegram.org/" target="_blank" rel="noreferrer">
+              <span class="contact-icon telegram-icon" aria-hidden="true">➤</span>
+              <strong>Telegram</strong>
+              <span>@PhantomCode</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="neon-divider section-wrap" aria-hidden="true"></div>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <span>© <span id="current-year"></span> Huzaifa Esmail. All rights reserved.</span>
+      <span class="footer-motto">Code · Learn · Build · Grow</span>
+      <span>Designed with <b>♥</b> by <strong>Phantom Code</strong></span>
+    </footer>
+
+    <dialog class="contact-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close icon-button" type="button" aria-label="Close contact form">×</button>
+      <div class="dialog-heading">
+        <p class="section-kicker">DROP A MESSAGE</p>
+        <h2 id="dialog-title">Send a <span class="gradient-text">Message</span></h2>
+        <p>I’ll get back to you as soon as possible.</p>
+      </div>
+      <form class="contact-form">
+        <label>
+          Your name
+          <input name="name" autocomplete="name" placeholder="John Doe" required />
+        </label>
+        <label>
+          Your email
+          <input name="email" type="email" autocomplete="email" placeholder="john@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Hello Huzaifa..." required></textarea>
+        </label>
+        <button class="button button-primary form-submit" type="submit">Open email app <span aria-hidden="true">↗</span></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+  </body>
+</html>
